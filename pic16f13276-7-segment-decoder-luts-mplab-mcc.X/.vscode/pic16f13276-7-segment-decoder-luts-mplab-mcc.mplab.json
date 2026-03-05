@@ -8,7 +8,7 @@
       "device": "PIC16F13276",
       "imageType": "application",
       "imagePath": "./out/pic16f13276-7-segment-decoder-luts-mplab-mcc/free.elf",
-      "toolProperties": "free-tool",
+      "toolProperties": "tool",
       "tool": "nEdbgTool",
       "packs": [
         {
@@ -26,6 +26,7 @@
       "device": "PIC16F13276",
       "imageType": "application",
       "imagePath": "./out/pic16f13276-7-segment-decoder-luts-mplab-mcc/pro.elf",
+      "toolProperties": "tool",
       "tool": "nEdbgTool",
       "packs": [
         {
@@ -89,7 +90,7 @@
         "HI-TECH-COMP.use-iar": false,
         "HI-TECH-COMP.verbose": false,
         "HI-TECH-COMP.warning-level": "-3",
-        "HI-TECH-COMP.what-to-do": "require",
+        "HI-TECH-COMP.what-to-do": "ignore",
         "HI-TECH-LINK.additional-options-checksumAVR2": "0",
         "HI-TECH-LINK.additional-options-extend-address": false,
         "HI-TECH-LINK.additional-options-fillAVR2": "0",
@@ -103,9 +104,9 @@
         "HI-TECH-LINK.clear-bss": true,
         "HI-TECH-LINK.code-model-external": "wordwrite",
         "HI-TECH-LINK.create-html-files": false,
-        "HI-TECH-LINK.data-model-size-of-double": "32",
+        "HI-TECH-LINK.data-model-size-of-double": "24",
         "HI-TECH-LINK.data-model-size-of-double-gcc": "no-short-double",
-        "HI-TECH-LINK.data-model-size-of-float": "32",
+        "HI-TECH-LINK.data-model-size-of-float": "24",
         "HI-TECH-LINK.data-model-size-of-float-gcc": "no-short-float",
         "HI-TECH-LINK.display-class-usage": false,
         "HI-TECH-LINK.display-hex-usage": false,
@@ -129,7 +130,7 @@
         "HI-TECH-LINK.remove-unused-sections": true,
         "XC8-CO.stack-guidance": false,
         "XC8-config-global.advanced-elf": true,
-        "XC8-config-global.constdata-progmem": true,
+        "XC8-config-global.constdata-progmem": false,
         "XC8-config-global.gcc-opt-driver-new": true,
         "XC8-config-global.gcc-opt-std": "-std=c99",
         "XC8-config-global.gcc-output-file-format": "dwarf-3",
@@ -145,7 +146,7 @@
       }
     },
     {
-      "name": "free-tool",
+      "name": "tool",
       "type": "tool",
       "properties": {
         "AutoSelectMemRanges": "auto",
@@ -173,12 +174,13 @@
         "memories.id": true,
         "memories.instruction.ram.ranges": "${memories.instruction.ram.ranges}",
         "memories.programmemory": true,
-        "memories.programmemory.ranges": "0-1fff",
+        "memories.programmemory.ranges": "0-3fff",
         "poweroptions.powerenable": false,
         "programoptions.eraseb4program": true,
         "programoptions.preservedataflash": false,
         "programoptions.preservedataflash.ranges": "${memories.dataflash.default}",
         "programoptions.preserveeeprom": false,
+        "programoptions.preserveeeprom.ranges": "f000-f0ff",
         "programoptions.preserveprogramrange": false,
         "programoptions.preserveuserid": false,
         "programoptions.programuserotp": false,
